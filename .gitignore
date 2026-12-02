@@ -1,0 +1,2 @@
+# Ne jamais publier de données : sauvegardes et bases de lancement restent hors du dépôt.
+*.json
